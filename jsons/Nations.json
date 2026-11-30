@@ -2045,7 +2045,7 @@
         "innerColor": [218,97,12],
         "uniqueName": "Encomienda System",
         "uniques": [
-            "[-20]% City-State Influence degradation",
+            "Gain [6] Influence per turn with City-States you could demand tribute from",
             "Free [Worker] appears <upon discovering [Pottery] technology>"
         ],
         "cities": [
