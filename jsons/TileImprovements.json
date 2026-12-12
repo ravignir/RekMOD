@@ -659,8 +659,9 @@
         "uniques": [
             "[+2 Gold] <after discovering [Machinery]>",
             "[+2 Culture] <after discovering [Acoustics]>",
-            "Improves [Strategic] resource in this tile",
-            "Improves [Luxury] resource in this tile",
+            "Improves [Bonus] resource in this tile <in [Jungle] tiles>",
+            "Improves [Strategic] resource in this tile <in [Jungle] tiles>",
+            "Improves [Luxury] resource in this tile <in [Jungle] tiles>",
             "Pillaging this improvement yields approximately [+20 Gold]"
         ]
     },
