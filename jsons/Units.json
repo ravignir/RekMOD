@@ -2420,9 +2420,8 @@
         "requiredTech": "Replaceable Parts",
         "upgradesTo": "Infantry",
         //"obsoleteTech": "Plastics",
-        "promotions": ["Ambush Formation I","Ambush Formation II"],
+        "promotions": ["Ambush Formation I","Ambush Formation II","Foreign Land Bonus"],
         "uniques": [
-            "[+20]% Strength <when fighting in [Foreign Land] tiles>",
             "Can be purchased with [Gold] [in all cities]",
             "Only available <after adopting [Mercenary Army]>",
             "Mercenary", // temp fix for now
