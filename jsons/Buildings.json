@@ -489,10 +489,12 @@
     {
         "name": "Castle Builders",
         "cityStrength": 5,
+        "cityHealth": 50,
         "uniqueTo": "Normandy",
         "uniques": [
             "Unsellable", "Unbuildable",
-            "Cannot be purchased"
+            "Cannot be purchased",
+            "Destroyed when the city is captured"
         ]
     },
     {
