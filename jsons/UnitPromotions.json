@@ -172,19 +172,19 @@
     {
         "name": "Scouting I",
         "uniques": ["[+1] Sight"],
-        "unitTypes": ["Scout"]
+        "unitTypes": ["Scout","Helicopter"]
     },
     {
         "name": "Scouting II",
         "prerequisites": ["Scouting I"],
         "uniques": ["[+1] Sight"],
-        "unitTypes": ["Scout"]
+        "unitTypes": ["Scout","Helicopter"]
     },
     {
         "name": "Scouting III",
         "prerequisites": ["Scouting II"],
         "uniques": ["[+1] Movement"],
-        "unitTypes": ["Scout"]
+        "unitTypes": ["Scout","Helicopter"]
     },
     {
         "name": "Survivalism I",
