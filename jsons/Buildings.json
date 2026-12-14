@@ -489,7 +489,7 @@
     {
         "name": "Castle Builders",
         "cityStrength": 5,
-        "cityHealth": 50,
+        "cityHealth": 25,
         "uniqueTo": "Normandy",
         "uniques": [
             "Unsellable", "Unbuildable",
