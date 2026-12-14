@@ -41,7 +41,7 @@
         "name": "Earth Mother",
         "type": "Pantheon",
         "uniques": [
-            "[+2 Faith] from every [Iron]",
+            "[+1 Faith] from every [Iron]",
             "[+1 Faith] from every [Mine]"
         ]
     },
@@ -85,7 +85,7 @@
         "type": "Pantheon",
         "uniques": [
             "[+1 Production, +1 Faith] from every [Wine]",
-            "[+1 Production, +1 Faith] from every [Sugar]",
+            "[+1 Production, +1 Faith] from every [Incense]",
             "[+1 Production, +1 Faith] from every [Spices]"
         ]
     },
@@ -106,7 +106,7 @@
         "name": "Goddess of the Fields",
         "type": "Pantheon",
         "uniques": [
-            "[+2 Faith] from every [Incense]",
+            "[+2 Faith] from every [Sugar]",
             "[+2 Faith] from every [Cotton]",
             "[+2 Faith] from every [Tea]",
             "[+2 Faith] from every [Coffee]"
@@ -128,7 +128,7 @@
     {
         "name": "Messenger of the Gods",
         "type": "Pantheon",
-        "uniques": ["[+2 Science, +1 Faith] from each Trade Route"]
+        "uniques": ["[+2 Science] from each Trade Route"]
     },
     {
         "name": "Mystic Rituals",
@@ -313,7 +313,7 @@
     {
         "name": "Initiation Rites",
         "type": "Founder",
-        "uniques": ["[+100 Gold] when a city adopts this religion for the first time <(modified by game speed)>"]
+        "uniques": ["[+60 Gold] when a city adopts this religion for the first time <(modified by game speed)>"]
     },
     {
         "name": "Messiah",

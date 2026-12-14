@@ -70,6 +70,7 @@
         "techRequired": "Guilds",
         "uniques": [
             "[+1 Gold] <after discovering [Economics]>",
+            "Cannot be built on [resource] tiles",
             "Pillaging this improvement yields approximately [+20 Gold]"
         ],
         "shortcutKey": "T"
